@@ -16,7 +16,9 @@ return {
   { import = "astrocommunity.pack.markdown" },
   { import = "astrocommunity.pack.html-css" },
   { import = "astrocommunity.colorscheme.hybrid-nvim" },
-  { import = "astrocommunity.project.project-nvim" },
+  -- { import = "astrocommunity.project.project-nvim" },
   { import = "astrocommunity.completion.codeium-nvim", virtual_text = true },
+  { import = "astrocommunity.pack.typescript" },
+  { import = "astrocommunity.pack.html-css" },
   -- import/override with your plugins folder
 }
